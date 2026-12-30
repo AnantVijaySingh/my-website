@@ -1,7 +1,41 @@
 {
   "note": "Golden content baseline. See tests/capture-baseline.js and README.",
-  "essayCount": 18,
+  "essayCount": 19,
   "essays": [
+    {
+      "slug": "Celebrating-Entropy",
+      "title": "Celebrating Entropy",
+      "date": "2026-12-30",
+      "bodyClass": "essay-article__body",
+      "words": 1303,
+      "paragraphs": 44,
+      "headings": {
+        "h1": 1,
+        "h2": 0,
+        "h3": 4,
+        "h4": 0
+      },
+      "blockquotes": 0,
+      "lists": 0,
+      "images": [],
+      "textSha256": "9d2955955b5b8094d1ca0968b5324fd70b0a60b8db286b678ad3c0e00dd5ca47",
+      "opening": "AirPods run out of battery. The gym’s sound system is offline. Coming",
+      "closing": "the few liberties I took with the second law of thermodynamics here.",
+      "refs": [
+        "../about.html",
+        "../css/styles.css",
+        "../icons/arrow-left.svg",
+        "../icons/email.svg",
+        "../index.html",
+        "../index.html",
+        "../js/nav.js",
+        "../js/toggle.js",
+        "../quotes.html",
+        "../software.html",
+        "../time.html",
+        "/icons/favicon.ico"
+      ]
+    },
     {
       "slug": "Aftertaste",
       "title": "Aftertaste",
@@ -631,6 +665,7 @@
         "css/styles.css",
         "essays/Aftertaste.html",
         "essays/Ahhhhhh-When-I-hear-Quick-Wins.html",
+        "essays/Celebrating-Entropy.html",
         "essays/Consumption-Perception-Of-Learning-And-Production.html",
         "essays/Consumption.html",
         "essays/Decisions-And-Conviction.html",
